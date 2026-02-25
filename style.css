@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background: #eee;
+    height: 100vh;
+    align-items: start;
+}
+
+.container {
+    max-width: 350px;
+    width: 100%;
+    border-radius: 6px;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: #fff;
+}
+
+.title {
+    text-align: center;
+    text-transform: capitalize;
+}
+
+#box {
+    width: 150px;
+    height: 150px;
+    border-radius: 4px;
+    box-shadow: 3px 3px 6px 2px #000000;
+}
+
+.copy-box {
+    width: 100%;
+    display: flex;
+    background: #fff;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #00A5F8;
+}
+
+.copy-box input {
+    margin: 5px;
+    border: none;
+    padding: 5px;
+    width: 100%;
+    background: #f3f3f3;
+    outline: none;
+
+}
+
+.copy-box button {
+    background: #00A5F8;
+    padding: 10px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.actions {
+    width: 100%;
+    padding: 10px;
+}
+
+.sliders {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="range"] {
+    width: 100%;
+    height: 5px;
+    cursor: grab;
+    accent-color: #00a5f8;
+}
+
+input[type="range"]:active {
+    cursor: grabbing;
+}
+
+input[type="color"] {
+    width: 100%;
+    background: none;
+    border: 1px solid #000;
+    border-radius: 3px;
+    cursor: pointer;
+    height: 28px;
+}

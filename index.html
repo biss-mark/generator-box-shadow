@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur d'ombre</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="title">Générateur d'ombre</h2>
+        <div id="box"></div>
+        <div class="copy-box">
+            <input type="text" id="copy-content" readonly/>
+            <button id="btn-copy" onclick="btnCopy()"><i class="bi bi-copy"></i></button>
+        </div>
+        <div class="actions">
+            <div class="sliders">
+                <div class="x">
+                    <small>Gauche / Droite</small>
+                    <input type="range" class="slider" value="3" min="-20" max="20" />
+                </div>
+                <div class="y">
+                    <small>Haut / Bas</small>
+                    <input type="range" class="slider" value="3" min="-20" max="20" />
+                </div>
+                <div class="flou">
+                    <small>Flou</small>
+                    <input type="range" class="slider" value="6" min="0" max="40" />
+                </div>
+                <div class="propagation">
+                    <small>Propagation</small>
+                    <input type="range" class="slider" value="2" min="0" max="20" />
+                </div>
+            </div>
+            <div class="color">
+                <small>Couleur</small>
+                <input type="color" class="colorShadow" />
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
